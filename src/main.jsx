@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import TodaP7 from './pages/TodaP7.jsx'
 //  import { BrowserRouter, createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from "react-router-dom";
 // import Routerproject from './pages/Routerproject'
 // import Home from './components/Home.jsx';
@@ -45,6 +46,6 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App/>
+    <TodaP7/>
   </StrictMode>,
 )

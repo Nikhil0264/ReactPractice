@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import TodaP7 from './pages/TodaP7.jsx'
+import ReduxToolKit from './projects/ReduxToolKit.jsx'
 //  import { BrowserRouter, createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from "react-router-dom";
 // import Routerproject from './pages/Routerproject'
 // import Home from './components/Home.jsx';
@@ -46,6 +47,6 @@ import TodaP7 from './pages/TodaP7.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <TodaP7/>
+    <App/>
   </StrictMode>,
 )

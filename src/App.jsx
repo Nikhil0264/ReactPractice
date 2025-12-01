@@ -12,7 +12,9 @@ import { useEffect, useState } from 'react';
 import ThemeBtn from './components/pro8/ThemeBtn';
 import Card from './components/pro8/Card';
 import TodaP7 from './pages/TodaP7';
-
+import ReduxToolKit from './projects/ReduxToolKit';
+import { Provider } from 'react-redux'
+import { store } from '../Stores/Store/js'
 function App() {
   const [themeMode,setThemeMode] = useState("light");
   const lightTheme = () =>{
@@ -29,7 +31,9 @@ function App() {
 
   return ( 
           <>
-          <TodaP7/>
+          <Provider store={store}>
+          <ReduxToolKit/>
+          </Provider>
           </>
   
   )
